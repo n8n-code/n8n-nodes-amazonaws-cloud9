@@ -8,7 +8,7 @@ import type {
 export class AmazonawsCloud9Api implements ICredentialType {
 	name = 'N8nDevAmazonawsCloud9Api';
 
-	displayName = 'amazonaws-cloud9 API';
+	displayName = 'Amazonaws Cloud9 API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsCloud9/amazonaws-cloud9.png', dark: 'file:../nodes/AmazonawsCloud9/amazonaws-cloud9.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsCloud9Api implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://cloud9.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-cloud9 API server',
+			description: 'The base URL of your Amazonaws Cloud9 API server',
 		},
 		{
 			displayName: 'API Key',

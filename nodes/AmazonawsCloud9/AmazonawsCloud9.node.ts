@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsCloud9 implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-cloud9',
+		displayName: 'Amazonaws Cloud9',
 		name: 'N8nDevAmazonawsCloud9',
 		icon: { light: 'file:./amazonaws-cloud9.png', dark: 'file:./amazonaws-cloud9.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Cloud9 is a collection of tools that you can use to code, build, run, test, debug, and release software in the cloud. For more information about Cloud9, see th..',
-		defaults: { name: 'amazonaws-cloud9' },
+		description: 'Cloud9 is a cloud-based IDE for coding, building, testing, debugging, and releasing software.',
+		defaults: { name: 'Amazonaws Cloud9' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

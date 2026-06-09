@@ -53,9 +53,24 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post create environment ec 2, Post create environment membership, Post delete environment, Post delete environment membership, Post describe environment memberships, Post describe environment status, Post describe environments, Post list environments, Post list tags for resource, Post tag resource, Post untag resource, Post update environment, Post update environment membership |
+<details>
+<summary><b>Default</b> (13 operations)</summary>
+
+- Post Create Environment EC 2
+- Post Create Environment Membership
+- Post Delete Environment
+- Post Delete Environment Membership
+- Post Describe Environment Memberships
+- Post Describe Environment Status
+- Post Describe Environments
+- Post List Environments
+- Post List Tags For Resource
+- Post Tag Resource
+- Post Untag Resource
+- Post Update Environment
+- Post Update Environment Membership
+
+</details>
 
 ---
 

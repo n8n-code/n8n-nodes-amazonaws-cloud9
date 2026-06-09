@@ -325,7 +325,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Subnet Id",
+			"displayName": "Subnet ID",
 			"name": "subnetId",
 			"type": "string",
 			"default": "",
@@ -350,7 +350,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Image Id",
+			"displayName": "Image ID",
 			"name": "imageId",
 			"type": "string",
 			"default": "",
@@ -585,7 +585,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Environment Id",
+			"displayName": "Environment ID",
 			"name": "environmentId",
 			"type": "string",
 			"default": "",
@@ -747,7 +747,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Environment Id",
+			"displayName": "Environment ID",
 			"name": "environmentId",
 			"type": "string",
 			"default": "",
@@ -847,7 +847,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Environment Id",
+			"displayName": "Environment ID",
 			"name": "environmentId",
 			"type": "string",
 			"default": "",
@@ -1047,7 +1047,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Environment Id",
+			"displayName": "Environment ID",
 			"name": "environmentId",
 			"type": "string",
 			"default": "",
@@ -1222,7 +1222,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Environment Id",
+			"displayName": "Environment ID",
 			"name": "environmentId",
 			"type": "string",
 			"default": "",
@@ -1948,7 +1948,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Environment Id",
+			"displayName": "Environment ID",
 			"name": "environmentId",
 			"type": "string",
 			"default": "",
@@ -2133,7 +2133,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Environment Id",
+			"displayName": "Environment ID",
 			"name": "environmentId",
 			"type": "string",
 			"default": "",
